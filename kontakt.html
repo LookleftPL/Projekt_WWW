@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Szkoła Podstawowa nr 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="pasek-gorny">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+        <div class="dane-gorne">
+            <span>Tel: +48 12 345 67 89</span>
+            <span class="ms-3">Email: sekretariat@szkolapodstawowa.pl</span>
+        </div>
+        <div class="godziny-gorne">
+            <span>Sekretariat czynny: Pn-Pt 7:30 - 15:30</span>
+        </div>
+    </div>
+</div>
+
+<header class="naglowek container">
+    <div class="logo">
+        <img src="img/logo.png" alt="Herb Szkoły Podstawowej nr 1 z otwartą książką i globusem">
+        <div>
+            <h1>Szkoła Podstawowa nr 1</h1>
+            <p class="podtytul">Szkoła z tradycją i nowoczesnym podejściem</p>
+        </div>
+    </div>
+</header>
+
+<nav class="menu-glowne" aria-label="Menu główne">
+    <div class="container">
+        <ul class="lista-menu">
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="aktualnosci.html">Aktualności i Galerie</a></li>
+            <li><a class="aktywny" href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <section>
+        <h2 class="tytul-sekcji">Kontakt z sekretariatem</h2>
+        <div class="row mt-4">
+            <div class="col-md-7">
+                <form class="formularz-kontaktowy" action="#potwierdzenie">
+                    <div class="mb-3">
+                        <label for="imie" class="form-label">Imię i nazwisko rodzica lub ucznia</label>
+                        <input type="text" class="form-control" id="imie" placeholder="Anna Nowak" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Adres e-mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="anna.nowak@email.pl" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="wiadomosc" class="form-label">Treść wiadomości</label>
+                        <textarea class="form-control" id="wiadomosc" rows="4" placeholder="Wpisz pytanie do sekretariatu..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary przycisk-wyslij">
+                        Wyślij wiadomość
+                    </button>
+                </form>
+
+                <div id="potwierdzenie" class="alert alert-info mt-4 komunikat-wyslania" role="status">
+                    Dziękujemy za wypełnienie formularza. Wiadomość została przekazana do sekretariatu szkoły.
+                </div>
+            </div>
+            <div class="col-md-5 mt-4 mt-md-0">
+                <aside class="ramka-kontakt">
+                    <h3>Dane teleadresowe</h3>
+                    <p><strong>Szkoła Podstawowa nr 1</strong><br>
+                        ul. Szkolna 10, 00-001 Miasto</p>
+                    <p>Telefon: +48 12 345 67 89<br>
+                        Email: sekretariat@szkolapodstawowa.pl</p>
+                    <p>Godziny pracy sekretariatu:<br>
+                        Poniedziałek - Piątek: 7:30 - 15:30</p>
+                </aside>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="stopka text-center">
+    <div class="container">
+        <p class="mb-0">2026 Szkoła Podstawowa nr 1</p>
+    </div>
+</footer>
+
+</body>
+</html>
